@@ -1,0 +1,12 @@
+{
+  "name": "cburmeister",
+  "owner": { "name": "Corey Burmeister" },
+  "description": "Corey Burmeister's Claude Code plugins. Each one lives in its own repo.",
+  "plugins": [
+    {
+      "name": "tmux-agent-state",
+      "source": { "source": "github", "repo": "cburmeister/tmux-agent-state" },
+      "description": "Agent state on your tmux window tabs. For people who already live in tmux and run coding agents in it."
+    }
+  ]
+}
